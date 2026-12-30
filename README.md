@@ -84,6 +84,14 @@ Users can navigate through execution history, inspect variables, explore object 
 
 ---
 
+
+## Application Preview
+
+![PyVisual Desktop Application](/Screenshot/Image.png)
+
+*PyVisual desktop interface showing the Monaco Editor, interactive Code Visualizer, AI Tutor, execution controls, and output console.*
+
+
 ## Features
 
 ### 1. Monaco Code Editor
