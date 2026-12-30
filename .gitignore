@@ -1,0 +1,64 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+# build/ contains application icons and must be committed
+out/
+dist/
+
+# Packaged app and installer (published through GitHub Releases, not Git)
+release/*
+win-unpacked/
+builder-debug.yml
+
+# Build caches
+*.tsbuildinfo
+.vite/
+.eslintcache
+
+# Bundled Python runtime (recreate with npm run fetch:python)
+resources/python-runtime/
+resources/python-runtime.zip
+
+# Test output
+coverage/
+test-results/
+playwright-report/
+blob-report/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.bin
+.claude/settings.local.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/

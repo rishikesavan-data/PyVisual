@@ -1,0 +1,103 @@
+{
+  "name": "pyvisual",
+  "productName": "PyVisual",
+  "version": "1.0.0",
+  "description": "AI-powered Python learning IDE with interactive execution visualization",
+  "main": "./out/main/index.js",
+  "author": "PyVisual",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json && tsc -p tsconfig.e2e.json",
+    "test": "vitest run",
+    "test:py": "python -m unittest discover -s python/tests -v",
+    "test:e2e": "npm run build && playwright test",
+    "fetch:python": "node scripts/fetch-python-runtime.mjs",
+    "dist": "npm run fetch:python && npm run build && electron-builder --win nsis --x64",
+    "dist:dir": "npm run fetch:python && npm run build && electron-builder --win dir --x64"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "jsdom": "^29.1.1",
+    "lucide-react": "^1.96.0",
+    "monaco-editor": "^0.58.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "react-resizable-panels": "^4.28.1",
+    "remark-gfm": "^4.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "zustand": "^5.1.1"
+  },
+  "build": {
+    "appId": "com.pyvisual.app",
+    "productName": "PyVisual",
+    "copyright": "PyVisual",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "python",
+        "to": "python",
+        "filter": [
+          "launch.py",
+          "pyvisual_runtime/*.py"
+        ]
+      },
+      {
+        "from": "resources/python-runtime",
+        "to": "python-runtime",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "PyVisual"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PyVisual",
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "PyVisual-Setup-${version}.exe"
+    }
+  }
+}

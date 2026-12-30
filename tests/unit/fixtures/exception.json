@@ -1,0 +1,213 @@
+{
+"code": "a = 10\nb = 0\n\nresult = a / b\nprint(result)\n",
+"messages": [
+{
+"t": "ready",
+"python": "3.13.9",
+"executable": "C:\\Python313\\python.exe",
+"sandbox": {
+"applied": [
+"job-object",
+"memory-limit",
+"no-child-processes",
+"ui-restrictions",
+"audit-hook"
+],
+"warnings": []
+}
+},
+{
+"lines": 5,
+"loops": [],
+"lineKinds": {},
+"t": "meta"
+},
+{
+"t": "step",
+"i": 0,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": []
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 1,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "int",
+"v": 10
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 2,
+"ev": "line",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "int",
+"v": 10
+}
+],
+[
+"b",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 3,
+"ev": "exception",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"exc": {
+"type": "ZeroDivisionError",
+"msg": "division by zero"
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "int",
+"v": 10
+}
+],
+[
+"b",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 4,
+"ev": "return",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"ret": {
+"t": "none"
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "int",
+"v": 10
+}
+],
+[
+"b",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "error",
+"kind": "runtime",
+"type": "ZeroDivisionError",
+"msg": "division by zero",
+"line": 4,
+"traceback": [
+{
+"line": 4,
+"fn": "<module>",
+"text": "result = a / b"
+}
+],
+"sandbox": false
+},
+{
+"t": "done",
+"status": "exception",
+"duration": 0.00029859999995096587,
+"steps": 5,
+"traceTruncated": false
+}
+]
+}

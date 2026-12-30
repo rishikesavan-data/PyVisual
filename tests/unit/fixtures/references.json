@@ -1,0 +1,293 @@
+{
+"code": "a = [1, 2, 3]\nb = a\n\nb.append(4)\n\nprint(a)\nprint(b)\n",
+"messages": [
+{
+"t": "ready",
+"python": "3.13.9",
+"executable": "C:\\Python313\\python.exe",
+"sandbox": {
+"applied": [
+"job-object",
+"memory-limit",
+"no-child-processes",
+"ui-restrictions",
+"audit-hook"
+],
+"warnings": []
+}
+},
+{
+"lines": 7,
+"loops": [],
+"lineKinds": {},
+"t": "meta"
+},
+{
+"t": "step",
+"i": 0,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": []
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 1,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+]
+]
+}
+],
+"objs": [
+"1919117545408"
+],
+"heap": {
+"1919117545408": {
+"k": "list",
+"type": "list",
+"items": [
+{
+"t": "int",
+"v": 1
+},
+{
+"t": "int",
+"v": 2
+},
+{
+"t": "int",
+"v": 3
+}
+],
+"len": 3
+}
+},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 2,
+"ev": "line",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+],
+[
+"b",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+]
+]
+}
+],
+"objs": [
+"1919117545408"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 3,
+"ev": "line",
+"line": 6,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 6,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+],
+[
+"b",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+]
+]
+}
+],
+"objs": [
+"1919117545408"
+],
+"heap": {
+"1919117545408": {
+"k": "list",
+"type": "list",
+"items": [
+{
+"t": "int",
+"v": 1
+},
+{
+"t": "int",
+"v": 2
+},
+{
+"t": "int",
+"v": 3
+},
+{
+"t": "int",
+"v": 4
+}
+],
+"len": 4
+}
+},
+"out": 0,
+"loops": []
+},
+{
+"t": "out",
+"s": "[1, 2, 3, 4]\n"
+},
+{
+"t": "step",
+"i": 4,
+"ev": "line",
+"line": 7,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+],
+[
+"b",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+]
+]
+}
+],
+"objs": [
+"1919117545408"
+],
+"heap": {},
+"out": 13,
+"loops": []
+},
+{
+"t": "out",
+"s": "[1, 2, 3, 4]\n"
+},
+{
+"t": "step",
+"i": 5,
+"ev": "return",
+"line": 7,
+"fn": "<module>",
+"depth": 1,
+"ret": {
+"t": "none"
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"a",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+],
+[
+"b",
+{
+"t": "ref",
+"id": "1919117545408"
+}
+]
+]
+}
+],
+"objs": [
+"1919117545408"
+],
+"heap": {},
+"out": 26,
+"loops": []
+},
+{
+"t": "done",
+"status": "ok",
+"duration": 0.0004718999998658546,
+"exitCode": null,
+"steps": 6,
+"traceTruncated": false
+}
+]
+}

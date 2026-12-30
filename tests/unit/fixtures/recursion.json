@@ -1,0 +1,1259 @@
+{
+"code": "def factorial(n):\n    if n == 1:\n        return 1\n\n    return n * factorial(n - 1)\n\nprint(factorial(4))\n",
+"messages": [
+{
+"t": "ready",
+"python": "3.13.9",
+"executable": "C:\\Python313\\python.exe",
+"sandbox": {
+"applied": [
+"job-object",
+"memory-limit",
+"no-child-processes",
+"ui-restrictions",
+"audit-hook"
+],
+"warnings": []
+}
+},
+{
+"lines": 7,
+"loops": [],
+"lineKinds": {
+"1": [
+"def"
+],
+"2": [
+"if"
+],
+"5": [
+"return"
+],
+"3": [
+"return"
+]
+},
+"t": "meta"
+},
+{
+"t": "step",
+"i": 0,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": []
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 1,
+"ev": "line",
+"line": 7,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {
+"2811890915488": {
+"k": "function",
+"type": "function",
+"name": "factorial",
+"params": [
+"n"
+],
+"line": 1
+}
+},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 2,
+"ev": "call",
+"line": 1,
+"fn": "factorial",
+"depth": 2,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 1,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 3,
+"ev": "line",
+"line": 2,
+"fn": "factorial",
+"depth": 2,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 2,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 4,
+"ev": "line",
+"line": 5,
+"fn": "factorial",
+"depth": 2,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 5,
+"ev": "call",
+"line": 1,
+"fn": "factorial",
+"depth": 3,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 1,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 6,
+"ev": "line",
+"line": 2,
+"fn": "factorial",
+"depth": 3,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 2,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 7,
+"ev": "line",
+"line": 5,
+"fn": "factorial",
+"depth": 3,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 8,
+"ev": "call",
+"line": 1,
+"fn": "factorial",
+"depth": 4,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 1,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 9,
+"ev": "line",
+"line": 2,
+"fn": "factorial",
+"depth": 4,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 2,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 10,
+"ev": "line",
+"line": 5,
+"fn": "factorial",
+"depth": 4,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 11,
+"ev": "call",
+"line": 1,
+"fn": "factorial",
+"depth": 5,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+},
+{
+"fid": 5,
+"fn": "factorial",
+"line": 1,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 12,
+"ev": "line",
+"line": 2,
+"fn": "factorial",
+"depth": 5,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+},
+{
+"fid": 5,
+"fn": "factorial",
+"line": 2,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 13,
+"ev": "line",
+"line": 3,
+"fn": "factorial",
+"depth": 5,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+},
+{
+"fid": 5,
+"fn": "factorial",
+"line": 3,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 14,
+"ev": "return",
+"line": 3,
+"fn": "factorial",
+"depth": 5,
+"ret": {
+"t": "int",
+"v": 1
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+},
+{
+"fid": 5,
+"fn": "factorial",
+"line": 3,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 15,
+"ev": "return",
+"line": 5,
+"fn": "factorial",
+"depth": 4,
+"ret": {
+"t": "int",
+"v": 2
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+},
+{
+"fid": 4,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 16,
+"ev": "return",
+"line": 5,
+"fn": "factorial",
+"depth": 3,
+"ret": {
+"t": "int",
+"v": 6
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+},
+{
+"fid": 3,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 17,
+"ev": "return",
+"line": 5,
+"fn": "factorial",
+"depth": 2,
+"ret": {
+"t": "int",
+"v": 24
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+},
+{
+"fid": 2,
+"fn": "factorial",
+"line": 5,
+"module": false,
+"locals": [
+[
+"n",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "out",
+"s": "24\n"
+},
+{
+"t": "step",
+"i": 18,
+"ev": "return",
+"line": 7,
+"fn": "<module>",
+"depth": 1,
+"ret": {
+"t": "none"
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 7,
+"module": true,
+"locals": [
+[
+"factorial",
+{
+"t": "ref",
+"id": "2811890915488"
+}
+]
+]
+}
+],
+"objs": [
+"2811890915488"
+],
+"heap": {},
+"out": 3,
+"loops": []
+},
+{
+"t": "done",
+"status": "ok",
+"duration": 0.0010209000001850654,
+"exitCode": null,
+"steps": 19,
+"traceTruncated": false
+}
+]
+}

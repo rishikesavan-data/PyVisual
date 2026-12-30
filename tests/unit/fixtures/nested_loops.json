@@ -1,0 +1,1048 @@
+{
+"code": "for i in range(3):\n    for j in range(2):\n        print(i, j)\n",
+"messages": [
+{
+"t": "ready",
+"python": "3.13.9",
+"executable": "C:\\Python313\\python.exe",
+"sandbox": {
+"applied": [
+"job-object",
+"memory-limit",
+"no-child-processes",
+"ui-restrictions",
+"audit-hook"
+],
+"warnings": []
+}
+},
+{
+"lines": 3,
+"loops": [
+{
+"line": 1,
+"end": 3,
+"bodyStart": 2,
+"kind": "for",
+"target": "i",
+"iter": "range(3)"
+},
+{
+"line": 2,
+"end": 3,
+"bodyStart": 3,
+"kind": "for",
+"target": "j",
+"iter": "range(2)"
+}
+],
+"lineKinds": {
+"1": [
+"loop"
+],
+"2": [
+"loop"
+]
+},
+"t": "meta"
+},
+{
+"t": "step",
+"i": 0,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": []
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 0,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 1,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 1,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 0,
+"act": 2,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 2,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 0
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 1,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 1,
+"act": 2,
+"atHeader": false
+}
+]
+},
+{
+"t": "out",
+"s": "0 0\n"
+},
+{
+"t": "step",
+"i": 3,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 0
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 4,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 1,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 1,
+"act": 2,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 4,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 0
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 4,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 1,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 2,
+"act": 2,
+"atHeader": false
+}
+]
+},
+{
+"t": "out",
+"s": "0 1\n"
+},
+{
+"t": "step",
+"i": 5,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 0
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 8,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 1,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 2,
+"act": 2,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 6,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 0
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 8,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 1,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 7,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 1
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 8,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 2,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 0,
+"act": 3,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 8,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 1
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 8,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 2,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 1,
+"act": 3,
+"atHeader": false
+}
+]
+},
+{
+"t": "out",
+"s": "1 0\n"
+},
+{
+"t": "step",
+"i": 9,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 1
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 12,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 2,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 1,
+"act": 3,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 10,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 1
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 12,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 2,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 2,
+"act": 3,
+"atHeader": false
+}
+]
+},
+{
+"t": "out",
+"s": "1 1\n"
+},
+{
+"t": "step",
+"i": 11,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 1
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 16,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 2,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 2,
+"act": 3,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 12,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 1
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 16,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 2,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 13,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 2
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 16,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 3,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 0,
+"act": 4,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 14,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 2
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 16,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 3,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 1,
+"act": 4,
+"atHeader": false
+}
+]
+},
+{
+"t": "out",
+"s": "2 0\n"
+},
+{
+"t": "step",
+"i": 15,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 2
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 20,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 3,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 1,
+"act": 4,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 16,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 2
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 20,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 3,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 2,
+"act": 4,
+"atHeader": false
+}
+]
+},
+{
+"t": "out",
+"s": "2 1\n"
+},
+{
+"t": "step",
+"i": 17,
+"ev": "line",
+"line": 2,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 2,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 2
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 24,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 3,
+"act": 1,
+"atHeader": false
+},
+{
+"line": 2,
+"kind": "for",
+"iter": 2,
+"act": 4,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 18,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 2
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 24,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 3,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 19,
+"ev": "return",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"ret": {
+"t": "none"
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": [
+[
+"i",
+{
+"t": "int",
+"v": 2
+}
+],
+[
+"j",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 24,
+"loops": [
+{
+"line": 1,
+"kind": "for",
+"iter": 3,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "done",
+"status": "ok",
+"duration": 0.0009096000003410154,
+"exitCode": null,
+"steps": 20,
+"traceTruncated": false
+}
+]
+}
