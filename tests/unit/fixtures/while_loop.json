@@ -1,0 +1,465 @@
+{
+"code": "count = 0\n\nwhile count < 4:\n    count += 1\n\nprint(count)\n",
+"messages": [
+{
+"t": "ready",
+"python": "3.13.9",
+"executable": "C:\\Python313\\python.exe",
+"sandbox": {
+"applied": [
+"job-object",
+"memory-limit",
+"no-child-processes",
+"ui-restrictions",
+"audit-hook"
+],
+"warnings": []
+}
+},
+{
+"lines": 6,
+"loops": [
+{
+"line": 3,
+"end": 4,
+"bodyStart": 4,
+"kind": "while",
+"cond": "count < 4"
+}
+],
+"lineKinds": {
+"3": [
+"loop"
+]
+},
+"t": "meta"
+},
+{
+"t": "step",
+"i": 0,
+"ev": "line",
+"line": 1,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 1,
+"module": true,
+"locals": []
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "step",
+"i": 1,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 0,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 2,
+"ev": "line",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 0
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 1,
+"act": 1,
+"atHeader": false
+}
+]
+},
+{
+"t": "step",
+"i": 3,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 1,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 4,
+"ev": "line",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 1
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 2,
+"act": 1,
+"atHeader": false
+}
+]
+},
+{
+"t": "step",
+"i": 5,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 2,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 6,
+"ev": "line",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 2
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 3,
+"act": 1,
+"atHeader": false
+}
+]
+},
+{
+"t": "step",
+"i": 7,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 3,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 8,
+"ev": "line",
+"line": 4,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 4,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 3
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 4,
+"act": 1,
+"atHeader": false
+}
+]
+},
+{
+"t": "step",
+"i": 9,
+"ev": "line",
+"line": 3,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 3,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": [
+{
+"line": 3,
+"kind": "while",
+"iter": 4,
+"act": 1,
+"atHeader": true
+}
+]
+},
+{
+"t": "step",
+"i": 10,
+"ev": "line",
+"line": 6,
+"fn": "<module>",
+"depth": 1,
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 6,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 0,
+"loops": []
+},
+{
+"t": "out",
+"s": "4\n"
+},
+{
+"t": "step",
+"i": 11,
+"ev": "return",
+"line": 6,
+"fn": "<module>",
+"depth": 1,
+"ret": {
+"t": "none"
+},
+"stack": [
+{
+"fid": 1,
+"fn": "<module>",
+"line": 6,
+"module": true,
+"locals": [
+[
+"count",
+{
+"t": "int",
+"v": 4
+}
+]
+]
+}
+],
+"objs": [],
+"heap": {},
+"out": 2,
+"loops": []
+},
+{
+"t": "done",
+"status": "ok",
+"duration": 0.00047670000003563473,
+"exitCode": null,
+"steps": 12,
+"traceTruncated": false
+}
+]
+}
